@@ -306,6 +306,7 @@ form .btn{text-align:center}
 .logo img{height:2.5rem;width:auto;display:block;animation:none;filter:none;transition:none}
 .nm{font-size:1.6rem;color:#fff;white-space:nowrap}
 .work img.th{width:100%;height:10rem;object-fit:cover;object-position:top;display:block}.work .lk2{display:block;width:max-content;margin-top:.7rem;padding:.45rem 1rem;font-size:.85rem}.o a{color:var(--accent);font-weight:600;font-size:.85rem}
+.o img.tp{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:.5rem;margin-bottom:.7rem;border:1px solid var(--line);display:block}.catb{text-align:left;font:inherit;color:inherit;width:100%;cursor:pointer}.catb:hover{border-color:var(--accent)}.cnt{color:var(--accent);font-weight:600;font-size:.85rem}
 </style>
 </head>
 <body>
@@ -320,7 +321,7 @@ form .btn{text-align:center}
 
 <main>
 <div class="view" id="v-beranda">
-<div class="hero"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="gedung-beranda.mp4"></video><div class="wrap hin">
+<div class="hero"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="video/gedung-beranda.mp4"></video><div class="wrap hin">
 <div>
 <h1>Website profesional untuk usaha Anda, dengan harga terjangkau.</h1>
 <p>Bara Home membangun website yang rapi, modern, dan berperforma cepat, sehingga bisnis Anda tampil kredibel serta mudah ditemukan dan dihubungi oleh calon pelanggan.</p>
@@ -328,9 +329,9 @@ form .btn{text-align:center}
 </div>
 <div class="scene"><div class="float"><div class="tilt"><div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><b id="murl">kopisenja.id</b></div>
 <div class="stage">
-<div class="site vid on" data-url="kopisenja.id"><video muted playsinline preload="auto" src="klip-kopi.mp4"></video><div class="cap"><b>Kopi Senja</b><span>Seduh harimu dengan cita rasa terbaik</span></div></div>
-<div class="site vid" data-url="velocegt.com"><video muted playsinline preload="auto" src="klip-mobil.mp4"></video><div class="cap"><b>Veloce GT</b><span>Koleksi mobil klasik dan sport pilihan</span></div></div>
-<div class="site vid" data-url="griyaprima.co.id"><video muted playsinline preload="auto" src="klip-rumah.mp4"></video><div class="cap"><b>Griya Prima</b><span>Temukan hunian impian Anda</span></div></div>
+<div class="site vid on" data-url="kopisenja.id"><video muted playsinline preload="auto" src="video/klip-kopi.mp4"></video><div class="cap"><b>Kopi Senja</b><span>Seduh harimu dengan cita rasa terbaik</span></div></div>
+<div class="site vid" data-url="velocegt.com"><video muted playsinline preload="auto" src="video/klip-mobil.mp4"></video><div class="cap"><b>Veloce GT</b><span>Koleksi mobil klasik dan sport pilihan</span></div></div>
+<div class="site vid" data-url="griyaprima.co.id"><video muted playsinline preload="auto" src="video/klip-rumah.mp4"></video><div class="cap"><b>Griya Prima</b><span>Temukan hunian impian Anda</span></div></div>
 </div></div><span class="chip c1" aria-hidden="true">Cepat &amp; ringan</span><span class="chip c2" aria-hidden="true">Responsif</span><span class="chip c3" aria-hidden="true">Ramah SEO</span><i class="plate"></i></div></div></div>
 </div></div>
 <section class="s"><div class="wrap">
@@ -352,7 +353,7 @@ form .btn{text-align:center}
 </div>
 
 <div class="view" id="v-tentang">
-<div class="page-head city" id="city"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="gedung-tentang.mp4"></video><div class="wrap"><h1 class="page-title">Tentang Bara Home</h1><p>Mitra pembuatan website yang membantu bisnis membangun kehadiran digital secara profesional, efisien, dan terjangkau.</p></div></div>
+<div class="page-head city" id="city"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" src="video/gedung-tentang.mp4"></video><div class="wrap"><h1 class="page-title">Tentang Bara Home</h1><p>Mitra pembuatan website yang membantu bisnis membangun kehadiran digital secara profesional, efisien, dan terjangkau.</p></div></div>
 <section class="s"><div class="wrap two">
 <div class="intro"><div class="txt"><div class="sec-head" style="margin-bottom:1rem"><h2>Kehadiran digital yang profesional untuk bisnis Anda</h2></div>
 <p>Bara Home adalah penyedia jasa pembuatan website bagi usaha kecil, menengah, dan perusahaan yang ingin tampil kredibel di dunia digital. Kami merancang website yang tidak hanya menarik secara visual, tetapi juga mendukung tujuan bisnis Anda.</p>
@@ -545,7 +546,15 @@ sc.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;
 sc.addEventListener('pointerleave',function(){t.style.removeProperty('--ry');t.style.removeProperty('--rx')})})();
 (function(){
 var V=document.getElementById('v-layanan'),box=document.getElementById('wbox'),stp=document.getElementById('stp'),err=document.getElementById('werr'),nx=document.getElementById('wnext'),bk=document.getElementById('wback'),h1=V.querySelector('.page-title'),hp=h1.nextElementSibling,H0=h1.textContent,P0=hp.textContent;
-var T=[['Kedai Kopi 1 – Kopi Senja','#8a5a34','Kedai kopi: Klasik hangat, foto latar','template-kopi-1.html'],['Kedai Kopi 2 – Ruang Seduh','#6B8F71','Kedai kopi: Minimalis modern','template-kopi-2.html'],['Kedai Kopi 3 – Biji & Jiwa','#C9A227','Kedai kopi: Gelap premium','template-kopi-3.html'],['Kedai Kopi 4 – Kedai Kenangan','#E4572E','Kedai kopi: Ceria penuh warna','template-kopi-4.html'],['Kedai Kopi 5 – Tepi Kopi','#B5541C','Kedai kopi: Industrial rustic','template-kopi-5.html'],['Otomotif','#c0302c','Dealer, bengkel, dan rental'],['Properti','#1f8f86','Rumah, apartemen, dan konstruksi'],['Fashion','#b4558b','Butik dan toko online'],['Company Profile','#1F4FA3','Profil perusahaan dan jasa'],['Kesehatan & Kecantikan','#4f8d5c','Klinik, salon, dan spa']];
+var CATS=[
+{id:'kopi',n:'Kedai Kopi',c:'#8a5a34',d:'Kafe, restoran, dan kuliner',t:[['Kopi Senja','Klasik hangat, foto latar','template-kopi-1.html'],['Ruang Seduh','Minimalis modern','template-kopi-2.html'],['Biji & Jiwa','Gelap premium','template-kopi-3.html'],['Kedai Kenangan','Ceria penuh warna','template-kopi-4.html'],['Tepi Kopi','Industrial rustic','template-kopi-5.html']]},
+{id:'otomotif',n:'Otomotif',c:'#c0302c',d:'Dealer, bengkel, dan rental',t:[]},
+{id:'properti',n:'Properti',c:'#1f8f86',d:'Rumah, apartemen, dan konstruksi',t:[]},
+{id:'fashion',n:'Fashion',c:'#b4558b',d:'Butik dan toko online',t:[]},
+{id:'company',n:'Company Profile',c:'#1F4FA3',d:'Profil perusahaan dan jasa',t:[]},
+{id:'kesehatan',n:'Kesehatan & Kecantikan',c:'#4f8d5c',d:'Klinik, salon, dan spa',t:[]}];
+function catOf(t){for(var i=0;i<CATS.length;i++){if(t===CATS[i].n||(CATS[i].t.length&&t.indexOf(CATS[i].n+' ')===0))return CATS[i].id}return ''}
+function thumb(n){var e=document.querySelector('img.th[alt="Tampilan template '+n+'"]');return e?e.src:''}
 var TD={'Kedai Kopi':['Makanan','.coffee'],'Otomotif':['Popular','.com'],'Properti':['Perumahan','.properties'],'Fashion':['Bisnis','.fashion'],'Company Profile':['Popular','.com'],'Kesehatan & Kecantikan':['Kesehatan','.clinic']};
 var P={Basic:{n:5,h:'Rp650 rb/Tahun',s:'Rp200.000'},Pro:{n:10,h:'Rp1,3 jt/Tahun',s:'Rp300.000'},Business:{n:15,h:'Rp2 jt/Tahun',s:'Rp400.000'}};
 var NM=['Beranda','Tentang Kami','Layanan','Portofolio','Kontak','Produk','Galeri','Artikel','FAQ','Testimoni','Tim Kami','Harga','Karier','Syarat & Ketentuan','Kebijakan Privasi'];
@@ -558,9 +567,12 @@ function $(i){return document.getElementById(i)}
 function E(x){return String(x||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function sapa(){var h=new Date().getHours();return h<11?'pagi':h<15?'siang':h<18?'sore':'malam'}
 function nn(){return P[S.pkg].n}
-function reset(k){S={pkg:k||'',tpl:'',menus:NM.slice(),tx:[],link:'',logo:null,logoUrl:'',dn:'',cat:'',ext:'',alt:'',have:false,c:{negara:'Indonesia'}};st=1}
+function reset(k){S={pkg:k||'',tpl:'',tc:'',menus:NM.slice(),tx:[],link:'',logo:null,logoUrl:'',dn:'',cat:'',ext:'',alt:'',have:false,c:{negara:'Indonesia'}};st=1}
 function mm(){return S.menus.slice(0,nn())}
-function s1(){return '<h2>1. Pilih template website</h2><p class="sub">Pilih tampilan dasar yang paling dekat dengan usaha Anda. Warna dan isi akan kami sesuaikan.</p><div class="opt">'+T.map(function(t){return '<label class="o"><div class="tm" style="--tc:'+t[1]+'"></div><input type="radio" name="tpl" value="'+E(t[0])+'"'+(S.tpl===t[0]?' checked':'')+'><b>'+E(t[0])+'</b><br><small>'+t[2]+'</small>'+(t[3]?'<br><a href="'+t[3]+'" target="_blank" rel="noopener">Lihat contoh</a>':'')+'</label>'}).join('')+'</div>'}
+function s1(){var c=CATS.filter(function(x){return x.id===S.tc})[0];
+if(!c)return '<h2>1. Pilih jenis usaha</h2><p class="sub">Pilih jenis usaha Anda. Setelah itu Anda akan melihat halaman template khusus untuk jenis usaha tersebut.</p><div class="opt">'+CATS.map(function(x){return '<button type="button" class="o catb" data-tc="'+x.id+'"><div class="tm" style="--tc:'+x.c+'"></div><b>'+E(x.n)+'</b><br><small>'+x.d+'</small><br><span class="cnt">'+(x.t.length?x.t.length+' template tersedia':'Template standar')+' &rsaquo;</span></button>'}).join('')+'</div>';
+var cards=c.t.length?c.t.map(function(t,i){var v=c.n+' '+(i+1)+' – '+t[0];return '<label class="o"><img class="tp" src="'+thumb(t[0])+'" alt="Tampilan template '+E(t[0])+'" onerror="this.remove()"><input type="radio" name="tpl" value="'+E(v)+'"'+(S.tpl===v?' checked':'')+'><b>'+E(t[0])+'</b><br><small>'+t[1]+'</small><br><a href="'+t[2]+'" target="_blank" rel="noopener">Lihat contoh</a></label>'}).join(''):'<label class="o"><div class="tm" style="--tc:'+c.c+'"></div><input type="radio" name="tpl" value="'+E(c.n)+'"'+(S.tpl===c.n?' checked':'')+'><b>Template standar '+E(c.n)+'</b><br><small>Contoh website khusus jenis usaha ini sedang disiapkan. Tampilan akan kami sesuaikan dengan kebutuhan Anda.</small></label>';
+return '<h2>1. Pilih template: '+E(c.n)+'</h2><p class="sub">'+(c.t.length?'Pilih salah satu template '+E(c.n)+'. Tekan Lihat contoh untuk membuka website contohnya di tab baru.':'Pilih template standar ini, lalu lanjutkan ke langkah berikutnya.')+'</p><div class="opt">'+cards+'</div>'}
 function mn(){var n=nn(),h='<h3 style="margin:1.5rem 0 .3rem">Menu website Anda</h3><p class="sub" style="margin-bottom:.9rem">Paket '+S.pkg+' mendapat <b>'+n+' menu</b> (sesuai '+n+' halaman). Tulis nama menu sesuai kebutuhan usaha Anda.</p><div class="fg">';for(var i=0;i<n;i++)h+='<label>Menu '+(i+1)+' dari '+n+'<input data-m="'+i+'" value="'+E(S.menus[i])+'" maxlength="40"></label>';return h+'</div>'}
 function s2(){return '<h2>2. Pilih layanan</h2><p class="sub">Paket menentukan jumlah halaman dan jumlah menu website Anda.</p><div class="opt">'+Object.keys(P).map(function(k){var p=P[k];return '<label class="o"><input type="radio" name="pkg" value="'+k+'"'+(S.pkg===k?' checked':'')+'><b>'+k+'</b> ('+p.n+' halaman)<br><small>'+p.h+', setup '+p.s+'</small></label>'}).join('')+'</div><div id="mn">'+mn()+'</div>'}
 function lg(){return S.logo?'<img src="'+S.logoUrl+'" alt="" style="height:3.2rem;max-width:9rem;object-fit:contain;vertical-align:middle;border-radius:.4rem;background:#fff;padding:.2rem"> <small>'+E(S.logo.name)+'. Lampirkan file ini di chat WhatsApp setelah pesan terkirim.</small>':'<small>Website tidak bisa mengirim file secara otomatis. Setelah memilih logo, lampirkan juga file-nya di chat WhatsApp setelah pesan terkirim.</small>'}
@@ -575,18 +587,18 @@ function mat(){return '*MATERI WEBSITE*\n'+(S.link?'Folder materi: '+S.link+'\n'
 function full(){return head()+mat()}
 function wa(){var f=full(),m=encodeURIComponent(f).length<1800?f:head()+'*MATERI WEBSITE*\n'+(S.link?'Folder materi: '+S.link+'\n':'')+'Isi materi lengkap setiap halaman saya kirim di chat berikutnya.\n\nTerima kasih.';return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(m)}
 function s6(){var c=S.c,p=P[S.pkg];return '<h2>6. Selesai</h2><p class="sub">Periksa ringkasan pesanan Anda, lalu kirim ke admin lewat WhatsApp.</p><dl class="sum"><dt>Template</dt><dd>'+E(S.tpl)+'</dd><dt>Paket</dt><dd>'+S.pkg+' ('+p.n+' halaman, '+p.h+', setup '+p.s+')</dd><dt>Menu</dt><dd>'+E(mm().join(', '))+'</dd><dt>Domain</dt><dd>'+E(dom())+'</dd><dt>Logo</dt><dd>'+(S.logo?E(S.logo.name):'-')+'</dd><dt>Perusahaan</dt><dd>'+E(c.nama)+'</dd><dt>Alamat</dt><dd>'+E([c.alamat,c.kota,c.prov,c.pos,c.negara].join(', '))+'</dd><dt>Kontak</dt><dd>'+E(c.tel+' | '+c.email)+'</dd></dl><div class="cta2" style="margin-top:0"><a class="btn" href="'+E(wa())+'" target="_blank" rel="noopener">Kirim pesanan lewat WhatsApp</a><button type="button" class="btn ghost" id="wcopy">Salin rincian lengkap</button><button type="button" class="btn ghost" id="wnew">Mulai pesanan baru</button></div><p class="fb">Setelah WhatsApp terbuka, tekan kirim.'+(S.logo?' Jangan lupa lampirkan file logo ('+E(S.logo.name)+') di chat yang sama.':'')+' Admin kami akan membalas dengan konfirmasi dan langkah berikutnya.</p>'}
-function R(keep){stp.innerHTML=L.map(function(l,i){return '<li class="'+(i+1===st?'on':i+1<st?'ok':'')+'">'+(i+1)+'. '+l+'</li>'}).join('');err.textContent='';bk.textContent=st===1?'Ganti paket':'Kembali';nx.textContent=st===5?'Lihat ringkasan':'Lanjut';nx.style.display=st===6?'none':'';box.innerHTML=[0,s1,s2,s3,s4,s5,s6][st]();
+function R(keep){stp.innerHTML=L.map(function(l,i){return '<li class="'+(i+1===st?'on':i+1<st?'ok':'')+'">'+(i+1)+'. '+l+'</li>'}).join('');err.textContent='';bk.textContent=st===1?(S.tc?'Kembali ke jenis usaha':'Ganti paket'):'Kembali';nx.textContent=st===5?'Lihat ringkasan':'Lanjut';nx.style.display=(st===6||(st===1&&!S.tc))?'none':'';box.innerHTML=[0,s1,s2,s3,s4,s5,s6][st]();
 if(st===4)pv();
 if(st===6){var cp=$('wcopy');cp.onclick=function(){var t=full();function ok(){cp.textContent='Tersalin'}function fb2(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb2)}else{fb2()}};$('wnew').onclick=function(){exit()}}
 if(!keep)window.scrollTo(0,0)}
 function q(s){return box.querySelectorAll(s)}
 function cm(){q('[data-m]').forEach(function(e){S.menus[e.dataset.m]=e.value.trim()})}
-function C(){if(st===1){var r=box.querySelector('[name=tpl]:checked');S.tpl=r?r.value:''}
+function C(){if(st===1){var r=box.querySelector('[name=tpl]:checked');if(r)S.tpl=r.value}
 if(st===2){var k=box.querySelector('[name=pkg]:checked');S.pkg=k?k.value:S.pkg;cm()}
 if(st===3){q('[data-t]').forEach(function(e){S.tx[e.dataset.t]=e.value.trim()});S.link=$('lk').value.trim()}
 if(st===4){S.dn=$('dn').value.trim().toLowerCase().replace(/\s+/g,'');S.cat=$('dc').value;var d=box.querySelector('[name=de]:checked');if(d)S.ext=d.value;S.alt=$('da').value.trim();S.have=$('dh').checked}
 if(st===5){q('[data-c]').forEach(function(e){S.c[e.dataset.c]=e.value.trim()})}}
-function chk(){if(st===1&&!S.tpl)return 'Pilih salah satu template.';
+function chk(){if(st===1&&!S.tpl)return S.tc?'Pilih salah satu template.':'Pilih jenis usaha terlebih dahulu.';
 if(st===2){if(!S.pkg)return 'Pilih salah satu layanan.';for(var i=0;i<nn();i++){if(!S.menus[i])return 'Lengkapi nama Menu '+(i+1)+'.'}}
 if(st===3&&!S.link){for(var j=0;j<nn();j++){if(!S.tx[j])return 'Isi materi Halaman '+(j+1)+', atau cantumkan tautan folder materi.'}}
 if(st===4){if(!S.dn)return 'Tulis nama domain yang Anda inginkan.';if(!S.have&&/[^a-z0-9-]/.test(S.dn))return 'Nama domain hanya boleh huruf, angka, dan tanda hubung. Ekstensi dipilih di atas.'}
@@ -601,8 +613,9 @@ else if(t.name==='de'){S.ext=t.value;pv()}
 else if(t.id==='dh'){S.have=t.checked;pv()}
 else if(t.id==='lg'){var f=t.files[0];if(!f)return;if(f.size>5e6){err.textContent='Ukuran logo maksimal 5 MB.';t.value='';return}var r=new FileReader();r.onload=function(){S.logo=f;S.logoUrl=r.result;err.textContent='';$('lgp').innerHTML=lg()};r.readAsDataURL(f)}});
 box.addEventListener('input',function(e){if(e.target.id==='dn'){S.dn=e.target.value.trim().toLowerCase().replace(/\s+/g,'');pv()}});
+box.addEventListener('click',function(e){var b=e.target.closest('[data-tc]');if(!b)return;var id=b.dataset.tc;if(catOf(S.tpl)!==id)S.tpl='';S.tc=id;R()});
 nx.onclick=function(){C();var m=chk();if(m){err.textContent=m;return}st++;R()};
-bk.onclick=function(){C();if(st===1){exit();return}st--;R()};
+bk.onclick=function(){C();if(st===1){if(S.tc){S.tc='';R();return}exit();return}st--;if(st===1)S.tc=catOf(S.tpl);R()};
 document.querySelectorAll('#v-layanan [data-plan]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();start(a.dataset.plan)})});
 })();
 document.querySelectorAll('video').forEach(function(v){v.addEventListener('error',function(){var a=v.getAttribute('src')||'',m=a.match(/^(video\/)?([\w-]+\.mp4)$/);if(!m||v.dataset.retry)return;v.dataset.retry=1;v.src=m[1]?m[2]:'video/'+m[2];v.load();if(v.hasAttribute('autoplay')){var q=v.play();if(q&&q.catch)q.catch(function(){})}})});
